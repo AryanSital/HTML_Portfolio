@@ -1,0 +1,176 @@
+/* General page styles */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(to right, #0d1b2a, #1b4332); /* dark blue-green gradient */
+  color: white;
+}
+
+/* Header layout */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  position: relative;
+}
+
+/* Dropdown navigation */
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropbtn {
+  background-color: #1b4332;
+  color: white;
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  right: 0;
+  background-color: #1b4332;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px rgba(0,0,0,0.3);
+  z-index: 1;
+}
+
+.dropdown-content a {
+  color: white;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+}
+
+.dropdown-content a:hover {
+  background-color: #4fd197;
+  color: black;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+.dropdown:hover .dropbtn {
+  background-color: #4fd1c5;
+  color: black;
+}
+
+/* Main section */
+main {
+  padding: 40px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+h2 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+p {
+  line-height: 1.6;
+  font-size: 16px;
+}
+/* Portfolio project boxes */
+.project-box {
+  background: #1b263b;
+  border: 2px solid #00ffcc;
+  border-radius: 10px;
+  margin: 20px 0;
+  padding: 20px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.project-box:hover {
+  transform: scale(1.02);
+  box-shadow: 0px 4px 20px rgba(0, 255, 204, 0.4);
+}
+
+details summary {
+  font-size: 22px;
+  font-weight: bold;
+  color: #00ffcc;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+details p {
+  font-size: 18px;
+  color: white;
+  line-height: 1.6;
+}
+/* About Me Box Styling */
+.about-box {
+  background: #1b263b;
+  border: 2px solid #00ffcc;
+  border-radius: 10px;
+  margin: 30px 0;
+  padding: 25px;
+  font-size: 18px;
+  line-height: 1.7;
+  color: white;
+  box-shadow: 0px 4px 20px rgba(0, 255, 204, 0.3);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.about-box:hover {
+  transform: scale(1.01);
+  box-shadow: 0px 6px 25px rgba(0, 255, 204, 0.5);
+}
+/* Reusable Box Styling */
+.box {
+  background: #1b263b;
+  border: 2px solid #00ffcc;
+  border-radius: 12px;
+  padding: 25px;
+  margin: 30px auto;
+  max-width: 900px;
+  font-size: 18px;
+  line-height: 1.7;
+  color: white;
+  box-shadow: 0px 4px 20px rgba(0, 255, 204, 0.3);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.box:hover {
+  transform: scale(1.01);
+  box-shadow: 0px 6px 25px rgba(0, 255, 204, 0.5);
+}
+/* Reusable Box Styling */
+.box {
+  background: #1b263b;
+  border: 2px solid #00ffcc;
+  border-radius: 12px;
+  padding: 25px;
+  margin: 30px auto;
+  max-width: 900px;
+  font-size: 18px;
+  line-height: 1.7;
+  color: white;
+  box-shadow: 0px 4px 20px rgba(0, 255, 204, 0.3);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.box:hover {
+  transform: scale(1.01);
+  box-shadow: 0px 6px 25px rgba(0, 255, 204, 0.5);
+}
+/* Profile photo under name, aligned left */
+.profile-photo {
+  margin-top: 10px;
+  margin-left: 20px;
+}
+
+.profile-photo img {
+  width: 140px;
+  border-radius: 50%;
+  border: 2px solid white;
+}
